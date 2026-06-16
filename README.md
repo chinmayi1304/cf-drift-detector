@@ -37,9 +37,13 @@ EventBridge (daily 3 AM) → Lambda
 ## Services used (entirely within free tier)
 
  Lambda ~30 invocations/month, ~2 min each Free (well under 1M req + 400k GB-sec)
+ 
  EventBridge  30 cron triggers/month  Free 
+ 
  DynamoDB  < 1 MB Free (always-free tier) 
+ 
  Bedrock Haiku  ~30 calls/month, ~1k tokens each  ~$0.01/month 
+ 
  SNS ~30 emails/month  Free (1000 emails/month free) 
 
 **Total: ~$0.01/month**
@@ -100,7 +104,6 @@ Check your email within 1-2 minutes — you should receive the drift alert with 
 ### Step 7 — Screenshot for your README
 - The email alert showing Claude's explanation
 - DynamoDB table showing drift history entries
-- CloudWatch Logs showing the Lambda execution
 
 ---
 
